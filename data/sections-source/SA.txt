@@ -1,0 +1,135 @@
+# South and east
+Goolwa tramway | Goolwa > Port Elliot | 1854 | | Victor Harbor railway line | horse drawn until 1884
+Goolwa tramway | Port Elliot > Victor Harbor | 1864 | | Victor Harbor railway line
+Strathalbyn line | Goolwa > Strathalbyn | 1869 | | Victor Harbor railway line
+Strathalbyn line | Strathalbyn > Mount Barker Junction | 1884-09 | | Milang railway line
+Milang | Sandergrove > Milang | 1884-12-17 | 1970-06-17 | Milang railway line
+Port line | Adelaide > Port Dock | 1856-04-21 | | Outer Harbor and Port Dock lines
+Semaphore | Port Adelaide > Glanville | 1878-01-07 | | Semaphore railway line
+Semaphore | Glanville > Semaphore | 1878-01-07 | 1978-10-29 | Semaphore railway line
+Outer Harbor | Glanville > Outer Harbor | 1908 | | Semaphore railway line
+Grange line | Woodville > Grange | 1882-09 | | Grange line
+Henley Beach | Grange > Henley Beach | 1894 | 1957-09-01 | Henley Beach railway line
+Hendon | Albert Park > Hendon | 1940 | 1980-02-01 | Hendon railway line
+Finsbury | Woodville > Finsbury@-34.858,138.545 | 1940-09 | 1979-08-17 | Finsbury railway line | direct
+Glenelg railway | South Terrace > Glenelg | 1873-08-04 | 1929-04-02 | Glenelg railway line | became the Glenelg tram
+Holdfast Bay | Adelaide > Mile End > Glenelg | 1880-05-24 | 1929-12-15 | Holdfast Bay railway line
+Gawler line | Adelaide > Salisbury > Gawler | 1857 | | Gawler line
+Northfield | Dry Creek > Northfield | 1857-06-01 | 1995 | Northfield railway line
+Dry Creek to Port Adelaide | Dry Creek > Port Adelaide | 1868-02-01 | | Dry Creek-Port Adelaide railway line
+Penfield | Salisbury > Penfield | 1941 | 1991-01-04 | Penfield railway line
+Kapunda | Gawler > Roseworthy | 1860-08-13 | 2007-10-11 | Roseworthy–Peterborough railway line
+Kapunda | Roseworthy > Kapunda | 1860-08-13 | 2003-05-21 | Morgan railway line
+Morgan | Kapunda > Eudunda | 1878-09-23 | 1994-03-11 | Morgan railway line
+Morgan | Eudunda > Morgan | 1878-09-23 | 1969-11-02 | Morgan railway line
+Robertstown | Eudunda > Robertstown | 1914-12-09 | 1990-09-25 | Robertstown railway line
+Barossa | Gawler > Lyndoch > Nuriootpa | 1911-09-08 | 2014-06 | Barossa Valley railway line
+Barossa | Nuriootpa > Angaston | 1911-09-08 | 1992 | Barossa Valley railway line
+Truro | Nuriootpa > Truro | 1917-09-24 | 1990-02 | Barossa Valley railway line
+Adelaide to Melbourne | Adelaide > Belair > Aldgate | 1883-03-14 | | Adelaide–Wolseley railway line
+Adelaide to Melbourne | Aldgate > Nairne | 1883-11-28 | | Adelaide–Wolseley railway line
+Adelaide to Melbourne | Nairne > Murray Bridge > Tailem Bend > Bordertown | 1886-05-01 | | Adelaide–Wolseley railway line
+Adelaide to Melbourne | Bordertown > Wolseley > Serviceton | 1887-01-19 | | Adelaide–Wolseley railway line
+Mount Pleasant | Balhannah > Mount Pleasant | 1918-09-16 | 1963-03-04 | Mount Pleasant railway line
+Willunga | Adelaide Goodwood > Hallett Cove | 1915-01-20 | | Willunga railway line
+Willunga | Hallett Cove > Willunga@-35.27,138.553 | 1915-01-20 | 1969 | Willunga railway line
+Seaford line | Hallett Cove > Noarlunga Centre | 1978 | | Seaford line
+Seaford line | Noarlunga Centre > Seaford | 2014 | | Seaford line
+Tonsley | Woodlands Park > Tonsley | 1966 | | Flinders line
+Sedan | Monarto South > Apamurra | 1919-10-13 | 2005 | Sedan railway line
+Sedan | Apamurra > Cambrai | 1919-10-13 | 1987-10-09 | Sedan railway line
+Sedan | Cambrai > Sedan | 1919-10-13 | 1964-06-01 | Sedan railway line
+# Murraylands
+Pinnaroo | Tailem Bend > Pinnaroo | 1906-09-14 | 2015-07-31 | Pinnaroo railway line, South Australia
+Browns Well | Tailem Bend > Karoonda > Wanbi | 1913-01-06 | 2015-07-20 | Barmera railway line
+Browns Well | Wanbi > Alawoona | 1913-05-01 | 2015-07-20 | Barmera railway line
+Browns Well | Alawoona > Paruna | 1913-05-01 | 1990 | Barmera railway line
+Browns Well | Paruna > Meribah | 1913-05-07 | 1990 | Barmera railway line
+Browns Well | Meribah > Paringa | 1913-10-02 | 1990 | Barmera railway line
+Browns Well | Paringa > Renmark | 1927 | 1990 | Barmera railway line
+Browns Well | Renmark > Berri > Barmera | 1928-08-01 | 1990 | Barmera railway line
+Loxton | Alawoona > Loxton | 1914-02-13 | 2015-07-20 | Loxton railway line
+Waikerie | Karoonda > Galga | 1914-09-23 | 1994-03-04 | Waikerie railway line
+Waikerie | Galga > Waikerie | 1914-09-23 | 1990-03-14 | Waikerie railway line
+Peebinga | Karoonda > Peebinga | 1914-12-18 | 1990-12-07 | Peebinga railway line
+Yinkanie | Wanbi > Yinkanie | 1925-09-07 | 1971-05-01 | Yinkanie railway line
+# South east
+Kingston | Kingston SE > Naracoorte | 1876-06 | 1987-11-28 | Kingston SE railway line
+Mount Gambier line | Naracoorte > Custon | 1881-09-21 | 1995-04-12 | Mount Gambier railway line
+Mount Gambier line | Custon > Wolseley | 1883-04-18 | 1995-04-12 | Mount Gambier railway line
+Mount Gambier line | Naracoorte > Mount Gambier | 1887-06-14 | 1995-04-12 | Mount Gambier railway line
+Beachport | Mount Gambier > Millicent | 1879 | 1995-04 | Tantanoola, South Australia
+Beachport | Millicent > Beachport | 1879 | 1957 | Beachport
+Glencoe | Wandilo > Glencoe | 1904-08-22 | 1957-06 | Glencoe, South Australia
+Heywood line | Mount Gambier > VIC border@-37.819,140.965 | 1917-11-28 | 1995-04-11 | Mount Gambier–Heywood railway line
+# Mid north
+Burra line | Roseworthy > Tarlee | 1869-07-03 | 2005-10-31 | Roseworthy–Peterborough railway line
+Burra line | Tarlee > Saddleworth | 1870-02-21 | 2005-10-31 | Roseworthy–Peterborough railway line
+Burra line | Saddleworth > Manoora | 1870-02-21 | 2004-03-12 | Roseworthy–Peterborough railway line
+Burra line | Manoora > Burra | 1870-08-29 | 2004-03-12 | Roseworthy–Peterborough railway line
+Burra line | Burra > Hallett | 1878-03-10 | 1990-11-14 | Roseworthy–Peterborough railway line
+Burra line | Hallett > Terowie | 1880-12-14 | 1988-07-26 | Roseworthy–Peterborough railway line
+Burra line | Terowie > Peterborough | 1881-05-11 | 1988-07-26 | Roseworthy–Peterborough railway line
+Spalding | Riverton > Clare | 1918-07-05 | 1984-04-17 | Spalding railway line
+Spalding | Clare > Spalding | 1922-01-09 | 1984-04-17 | Spalding railway line
+Gladstone line | Hamley Bridge > Balaklava | 1880-01-15 | 2005-03-01 | Hamley Bridge–Gladstone railway line
+Gladstone line | Balaklava > Halbury | 1869 | 1989-03-29 | Balaklava–Moonta railway line
+Hoyleton tramway | Halbury > Hoyleton | 1869 | 1989-03-29 | Balaklava–Moonta railway line
+Gladstone line | Hoyleton > Blyth | 1876-03-14 | 1989-03-29 | Hamley Bridge–Gladstone railway line
+Gladstone line | Blyth > Brinkworth > Gulnare | 1894-07-02 | 1989-03-29 | Hamley Bridge–Gladstone railway line
+Gladstone line | Gulnare > Gladstone | 1894-07-02 | 1988-05-11 | Hamley Bridge–Gladstone railway line
+Moonta line | Balaklava > Port Wakefield | 1870 | 1984-04-04 | Rail transport in South Australia
+Moonta line | Port Wakefield > Paskeville | 1878-10-09 | 1984-04-04 | Balaklava–Moonta railway line
+Moonta line | Paskeville > Kadina | 1878-10-09 | 1990-03-14 | Balaklava–Moonta railway line
+Moonta line | Kadina > Wallaroo | 1861..1866 | 1993-03-03 | Balaklava–Moonta railway line
+Moonta line | Wallaroo > Moonta | 1866 | 1984-07-23 | Rail transport in South Australia
+Brinkworth line | Kadina > Snowtown | 1879-10-01 | 1993-03-03 | Kadina–Brinkworth railway line
+Brinkworth line | Snowtown > Brinkworth | 1894-07-02 | 1990-02-20 | Kadina–Brinkworth railway line
+Lochiel | Bumbunga > Lochiel | 1926 | 1981 | Lochiel railway line
+Port Broughton | Port Broughton > Mundoora | 1876-03-11 | 1942-08-03 | Port Broughton railway line
+Redhill line | Salisbury > Long Plains | 1917-04 | | Adelaide–Port Augusta railway line
+Redhill line | Long Plains > Snowtown > Redhill | 1925 | | Adelaide–Port Augusta railway line
+Redhill line | Redhill > Port Pirie | 1937 | 1982 | Adelaide–Port Augusta railway line
+Crystal Brook link | Redhill > Crystal Brook | 1982 | | Adelaide–Port Augusta railway line
+Broken Hill line | Port Pirie > Crystal Brook > Gladstone | 1876 | | Gladstone railway station, South Australia
+Broken Hill line | Gladstone > Jamestown > Peterborough | 1881 | | Peterborough, South Australia
+Broken Hill line | Peterborough > Yunta > Cockburn | 1887 | | Gladstone railway station, South Australia
+Wilmington | Gladstone > Laura | 1884-06-02 | 1990-03-14 | Wilmington railway line
+Wilmington | Laura > Booleroo Centre | 1910-04-13 | 1990-03-14 | Wilmington railway line
+Wilmington | Booleroo Centre > Wilmington | 1915-07-20 | 1990-03-14 | Wilmington railway line
+Quorn line | Peterborough > Orroroo > Eurelia | 1882-05-22 | 1988-11-22 | Peterborough–Quorn railway line
+Quorn line | Eurelia > Quorn | 1882-05-22 | 1987-03-03 | Peterborough–Quorn railway line
+# North and west
+Central Australia Railway | Port Augusta > Stirling North > Quorn | 1879 | | Quorn, South Australia
+Central Australia Railway | Quorn > Hawker > Beltana > Farina | 1882 | 1980 | Quorn, South Australia | only=OLD GHAN/GREAT NORTHERN RAILWAY
+Central Australia Railway | Farina > Marree | 1884 | 1980 | Central Australia Railway | only=OLD GHAN/GREAT NORTHERN RAILWAY
+Central Australia Railway | Marree > Coward Springs | 1888 | 1980 | Central Australia Railway | only=OLD GHAN/GREAT NORTHERN RAILWAY
+Central Australia Railway | Coward Springs > Oodnadatta | 1891 | 1980 | Central Australia Railway | only=OLD GHAN/GREAT NORTHERN RAILWAY
+Central Australia Railway | Oodnadatta > NT border@-26.0,134.774 | 1929-08-06 | 1980 | Central Australia Railway | only=OLD GHAN/GREAT NORTHERN RAILWAY
+Marree standard gauge | Stirling North > Copley | 1956-05-17 | 2016-04-27 | Marree railway line | only=LEIGH CREEK COALFIELD
+Marree standard gauge | Copley > Marree | 1957-07-27 | 1987-06-10 | Marree railway line
+Trans-Australian | Port Augusta > Tarcoola > Ooldea > Cook > Deakin | 1917-10-17 | | Trans-Australian Railway
+Trans-Australian | Port Augusta > Port Pirie | 1937 | | Trans-Australian Railway
+Tarcoola to Darwin | Tarcoola > Marla > NT border@-26.0,133.408 | 1980-10 | | Adelaide–Darwin railway line
+Whyalla line | Port Augusta > Whyalla | 1972-10-06 | | Whyalla railway line
+BHP Whyalla Tramway | Whyalla > Iron Knob | 1901-08-28 | | BHP Whyalla Tramway
+BHP Whyalla Tramway | Middleback > Iron Baron | 1930 | | BHP Whyalla Tramway
+BHP Whyalla Tramway | Iron Baron > Iron Duke | 1990 | | BHP Whyalla Tramway
+# Eyre Peninsula
+Eyre Peninsula Railway | Port Lincoln > Cummins | 1907-11-18 | 2019-05-31 | Eyre Peninsula Railway
+Eyre Peninsula Railway | Cummins > Yeelanna | 1909-04-01 | 2019-05-31 | Eyre Peninsula Railway
+Eyre Peninsula Railway | Yeelanna > Lock > Minnipa | 1913-05-05 | 2019-05-31 | Eyre Peninsula Railway
+Eyre Peninsula Railway | Minnipa > Nunjikompita | 1914-08-14 | 2019-05-31 | Eyre Peninsula Railway
+Eyre Peninsula Railway | Nunjikompita > Ceduna | 1915-02-08 | 2019-05-31 | Eyre Peninsula Railway
+Eyre Peninsula Railway | Ceduna > Thevenard | 1915-02-08 | | Eyre Peninsula Railway
+Eyre Peninsula Railway | Cummins > Moody | 1912-08-01 | 2019-05-31 | Eyre Peninsula Railway
+Eyre Peninsula Railway | Moody > Ungarra | 1913-03-31 | 2019-05-31 | Eyre Peninsula Railway
+Eyre Peninsula Railway | Ungarra > Kimba | 1913-07-11 | 2019-05-31 | Eyre Peninsula Railway
+Eyre Peninsula Railway | Kimba > Buckleboo@-32.918,136.205 | 1926-08-05 | 2005-03 | Eyre Peninsula Railway
+Mount Hope | Yeelanna > Kapinnie | 1914-10-09 | 2002-10 | Eyre Peninsula Railway
+Mount Hope | Kapinnie > Mount Hope | 1914-10-09 | 1965-07-12 | Eyre Peninsula Railway
+Penong | Wandana > Kowulka | 1924-02-07 | 1966-02-13 | Eyre Peninsula Railway
+Penong | Kowulka > Penong | 1924-02-07 | 1997-03-03 | Eyre Peninsula Railway
+Lake MacDonnell | Penong Junction > Kevin | 1966-02-13 | | Eyre Peninsula Railway
+Lake MacDonnell | Kevin > Kowulka | 1950-04-11 | 1997-03-03 | Eyre Peninsula Railway
+Coffin Bay | Port Lincoln > Coffin Bay@-34.67,135.526 | 1966 | 1989 | Coffin Bay tramway

@@ -1,0 +1,13 @@
+{"unit":"route miles unless km","scope":"government and private lines open for general traffic (1855-1912, 1942); government lines only (1919, 1960, 1977, 1980); operational heavy rail incl. Pilbara (2026)",
+"miles":{
+"1855":{"NSW":14,"SA":6},"1861":{"NSW":73,"VIC":114,"SA":56},"1871":{"NSW":358,"VIC":276,"QLD":218,"SA":133,"WA":12,"TAS":45},
+"1881":{"NSW":1040,"VIC":1247,"QLD":800,"SA":845,"WA":92,"TAS":168},"1891":{"NSW":2263,"VIC":2763,"QLD":2205,"SA":1666,"WA":656,"TAS":425,"NT":145},
+"1901":{"NSW":2926,"VIC":3238,"QLD":2904,"SA":1736,"WA":1984,"TAS":618,"NT":145},"1911":{"NSW":4027,"VIC":3574,"QLD":4390,"SA":1993,"WA":3208,"TAS":675,"NT":145},
+"1912":{"NSW":4098,"VIC":3673,"QLD":4633,"SA":1997,"WA":3430,"TAS":701,"NT":145},
+"1919":{"NSW":4824.67,"VIC":4189.52,"QLD":5469.45,"SA":3365.30,"WA":3992.17,"TAS":601.54,"NT":199.56,"ACT":4.94},
+"1942":{"NSW":6194.83,"VIC":4790.81,"QLD":6750.04,"SA":3860.73,"WA":5112.45,"TAS":758.28,"NT":489.73,"ACT":4.94},
+"1960":{"NSW":6349,"VIC":4049,"QLD":6407,"SA":3836,"WA":4574,"TAS":538,"NT":490,"ACT":5}},
+"km":{"1977":{"NSW":10130,"VIC":6251,"QLD":9796,"SA":5911,"WA":6895,"TAS":864,"NT":278,"ACT":8},
+"1980":{"NSW":10148,"VIC":5856,"QLD":9904,"SA":5914,"WA":6504,"TAS":851,"NT":278,"ACT":8},
+"2026":{"NSW":6788.8,"VIC":4150.5,"QLD":7681.9,"SA":2903.8,"WA":7474.3,"TAS":614.4,"NT":1690,"ACT":7.5}},
+"sources":{"1855-1912":"Official Year Book of the Commonwealth of Australia No. 6 (1913), section 17","1919":"Official Year Book No. 13 (1920), section 17","1942":"Official Year Book No. 35 (1942-43), section 5","1960":"CBCS, Transport and Communication Bulletin 51, 1959-60, table 8","1977":"ABS 9201.0 Rail, Bus and Air Transport 1976-77, table 3","1980":"BTE Information Paper 8, table 2.3","2026":"BITRE Trainline 13 (August 2026), table 29"}}

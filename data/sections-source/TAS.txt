@@ -1,0 +1,46 @@
+Launceston and Western | Launceston > Western Junction > Longford > Deloraine | 1871-02-10 | | Rail transport in Tasmania
+Western line | Deloraine > Lemana > Railton > Latrobe > Devonport | 1885-05-30 | | Rail transport in Tasmania
+Western line | Devonport > Ulverstone > Burnie | 1901-04-15 | | Rail transport in Tasmania
+Western line | Burnie > Wynyard | 1913-02-01 | 2003 | Rail transport in Tasmania
+Western line | Wynyard > Myalla | 1913 | 2003 | railtasmania.com/lines/farwestern_line.htm
+Western line | Myalla > Wiltshire | 1922-07-12 | 2003 | Rail transport in Tasmania
+Stanley line | Stanley > Wiltshire | 1919 | 1988 | railtasmania.com/lines/farwestern_line.htm
+Stanley line | Wiltshire > Irishtown | 1919 | 1987 | railtasmania.com/lines/farwestern_line.htm
+Stanley line | Irishtown > Smithton | 1921 | 1987 | railtasmania.com/lines/farwestern_line.htm
+Trowutta | Irishtown > Trowutta | 1919 | 1957..1973 | railtasmania.com/lines/farwestern_line.htm
+Main Line | Hobart > Bridgewater > Brighton > Parattah > Conara > Evandale | 1876-03-01 | | Rail transport in Tasmania
+Main Line | Evandale > Western Junction | 1876-11-01 | | Rail transport in Tasmania
+Mole Creek | Lemana > Mole Creek | 1890-04-05 | 1985-02-06 | Rail transport in Tasmania
+Scottsdale line | Launceston > Lilydale > Scottsdale | 1889-08-09 | 2005 | Rail transport in Tasmania
+Scottsdale line | Scottsdale > Branxholm | 1911-07-12 | 1992 | Rail transport in Tasmania
+Scottsdale line | Branxholm > Herrick | 1919-03-15 | 1992 | Rail transport in Tasmania
+Fingal line | Conara > Avoca > Fingal | 1886-06-29 | | Rail transport in Tasmania
+Fingal line | Fingal > St Marys | 1886-06-29 | 1988 | Fingal Line
+Oatlands | Parattah > Oatlands | 1885-05-13 | 1949-06-10 | Rail transport in Tasmania
+Derwent Valley | Bridgewater > New Norfolk | 1887-09-01 | | Rail transport in Tasmania
+Derwent Valley | New Norfolk > Glenora | 1888-07-22 | 1995 | Rail transport in Tasmania
+Derwent Valley | Glenora > Westerway | 1909 | 1995 | Derwent Valley Railway (Tasmania)
+Derwent Valley | Westerway > Maydena > Fitzgerald | 1917 | 1995 | Derwent Valley Railway (Tasmania)
+Derwent Valley | Fitzgerald > Kallista | 1936-07-06 | 1995 | Rail transport in Tasmania
+Sorell | Bellerive > Cambridge > Sorell | 1892-05-02 | 1926-06-30 | Rail transport in Tasmania
+Apsley | Brighton > Kempton > Apsley | 1891-04-22 | 1947-06 | railtasmania.com/lines/apsley_line.htm
+Roland | Railton > Sheffield > Roland | 1914 | 1949.. | Roland, Tasmania
+Nietta | Ulverstone > Nietta | 1915-12-20 | 1955 | Ulverstone, Tasmania
+Melrose | Don Junction > Melrose > Paloona | 1916-04-10 | 1963-10-16 | Rail transport in Tasmania
+Melrose | Paloona > Barrington@-41.336,146.28 | 1923-09-23 | 1928 | Don River Railway | direct
+Bell Bay | Launceston > Bell Bay | 1974-05-17 | | Rail transport in Tasmania
+Emu Bay Railway | Burnie > Hampshire > Guildford | 1878-02-01 | | Melba railway line
+Waratah | Guildford > Waratah | 1878-02-01 | 1921.. | Melba railway line
+Emu Bay Railway | Guildford > Rosebery | 1900-12-21 | | Railways on the West Coast of Tasmania
+Emu Bay Railway | Rosebery > Melba Flats | 1900-12-21 | | Melba railway line | closed 1965, reopened 1970
+Emu Bay Railway | Melba Flats > Zeehan | 1900-12-21 | 1965-08 | Melba railway line
+Hellyer spur | Guildford > Hellyer@-41.59,145.72 | 1989 | 1998.. | Emu Bay Railway
+Zeehan to Strahan | Zeehan > Strahan | 1892-02-04 | 1960-06-02 | Railways on the West Coast of Tasmania
+Mount Lyell | Queenstown > Teepookana | 1897-03-18 | 1963-08-10 | Railways on the West Coast of Tasmania | rebuilt and reopened 2000 to 2003 as a tourist railway
+Mount Lyell | Teepookana > Regatta Point | 1899-11-01 | 1963-08-10 | Railways on the West Coast of Tasmania
+North Mount Lyell | Linda > Pillinger | 1900-12-15 | 1929 | North Mount Lyell railway line
+Mount Dundas | Zeehan > Dundas@-41.875,145.42 | 1892-04-25 | 1932-07-05 | Railways on the West Coast of Tasmania
+North East Dundas | Zeehan > Williamsford@-41.80,145.51 | 1898-06-18 | 1932-07-05 | North East Dundas Tramway
+
+Preolenna | Flowerdale > Preolenna | 1917 | 1931 | railtasmania.com/lines/preolenna_line.htm
+Marrawah tramway | Smithton > Marrawah | 1913..1922 | 1961 | Marrawah Tramway

@@ -1,0 +1,109 @@
+year,state,km_on_this_map,official_km,percent,official_scope
+1861,NSW,106,117,90,government and private lines open for general traffic
+1861,VIC,176,183,96,government and private lines open for general traffic
+1861,QLD,0,0,,government and private lines open for general traffic
+1861,SA,103,90,115,government and private lines open for general traffic
+1861,WA,0,0,,government and private lines open for general traffic
+1861,TAS,0,0,,government and private lines open for general traffic
+1861,NT,0,0,,government and private lines open for general traffic
+1861,ACT,0,0,,government and private lines open for general traffic
+1861,Australia,386,391,99,government and private lines open for general traffic
+1871,NSW,547,576,95,government and private lines open for general traffic
+1871,VIC,433,444,98,government and private lines open for general traffic
+1871,QLD,356,351,101,government and private lines open for general traffic
+1871,SA,338,214,158,government and private lines open for general traffic
+1871,WA,0,19,0,government and private lines open for general traffic
+1871,TAS,72,72,100,government and private lines open for general traffic
+1871,NT,0,0,,government and private lines open for general traffic
+1871,ACT,0,0,,government and private lines open for general traffic
+1871,Australia,1746,1677,104,government and private lines open for general traffic
+1881,NSW,1670,1674,100,government and private lines open for general traffic
+1881,VIC,1966,2007,98,government and private lines open for general traffic
+1881,QLD,1188,1287,92,government and private lines open for general traffic
+1881,SA,1099,1360,81,government and private lines open for general traffic
+1881,WA,119,148,80,government and private lines open for general traffic
+1881,TAS,341,270,126,government and private lines open for general traffic
+1881,NT,0,0,,government and private lines open for general traffic
+1881,ACT,0,0,,government and private lines open for general traffic
+1881,Australia,6383,6746,95,government and private lines open for general traffic
+1891,NSW,3690,3642,101,government and private lines open for general traffic
+1891,VIC,4472,4447,101,government and private lines open for general traffic
+1891,QLD,3587,3549,101,government and private lines open for general traffic
+1891,SA,2662,2681,99,government and private lines open for general traffic
+1891,WA,961,1056,91,government and private lines open for general traffic
+1891,TAS,654,684,96,government and private lines open for general traffic
+1891,NT,216,233,93,government and private lines open for general traffic
+1891,ACT,0,0,,government and private lines open for general traffic
+1891,Australia,16241,16291,100,government and private lines open for general traffic
+1901,NSW,4842,4709,103,government and private lines open for general traffic
+1901,VIC,5159,5211,99,government and private lines open for general traffic
+1901,QLD,4690,4674,100,government and private lines open for general traffic
+1901,SA,2807,2794,100,government and private lines open for general traffic
+1901,WA,2765,3193,87,government and private lines open for general traffic
+1901,TAS,901,995,91,government and private lines open for general traffic
+1901,NT,216,233,93,government and private lines open for general traffic
+1901,ACT,0,0,,government and private lines open for general traffic
+1901,Australia,21381,21808,98,government and private lines open for general traffic
+1911,NSW,6182,6481,95,government and private lines open for general traffic
+1911,VIC,5658,5752,98,government and private lines open for general traffic
+1911,QLD,7170,7065,101,government and private lines open for general traffic
+1911,SA,3127,3207,98,government and private lines open for general traffic
+1911,WA,4595,5163,89,government and private lines open for general traffic
+1911,TAS,947,1086,87,government and private lines open for general traffic
+1911,NT,216,233,93,government and private lines open for general traffic
+1911,ACT,0,0,,government and private lines open for general traffic
+1911,Australia,27895,28988,96,government and private lines open for general traffic
+1919,NSW,8071,7765,104,government lines only
+1919,VIC,6684,6742,99,government lines only
+1919,QLD,9069,8802,103,government lines only
+1919,SA,5466,5416,101,government lines only
+1919,WA,6800,6425,106,government lines only
+1919,TAS,1136,968,117,government lines only
+1919,NT,298,321,93,government lines only
+1919,ACT,7,8,92,government lines only
+1919,Australia,37533,36447,103,government lines only
+1942,NSW,10210,9970,102,government and private lines open for general traffic
+1942,VIC,7147,7710,93,government and private lines open for general traffic
+1942,QLD,10461,10863,96,government and private lines open for general traffic
+1942,SA,6113,6213,98,government and private lines open for general traffic
+1942,WA,8098,8228,98,government and private lines open for general traffic
+1942,TAS,1154,1220,95,government and private lines open for general traffic
+1942,NT,766,788,97,government and private lines open for general traffic
+1942,ACT,7,8,92,government and private lines open for general traffic
+1942,Australia,43957,45000,98,government and private lines open for general traffic
+1960,NSW,10097,10218,99,government lines only
+1960,VIC,6574,6516,101,government lines only
+1960,QLD,10078,10311,98,government lines only
+1960,SA,6324,6173,102,government lines only
+1960,WA,6642,7361,90,government lines only
+1960,TAS,1052,866,122,government lines only
+1960,NT,766,789,97,government lines only
+1960,ACT,7,8,91,government lines only
+1960,Australia,41541,42242,98,government lines only
+1977,NSW,9674,10130,95,government lines only
+1977,VIC,5969,6251,95,government lines only
+1977,QLD,9684,9796,99,government lines only
+1977,SA,6227,5911,105,government lines only
+1977,WA,7892,6895,114,government lines only
+1977,TAS,990,864,115,government lines only
+1977,NT,281,278,101,government lines only
+1977,ACT,7,8,92,government lines only
+1977,Australia,40724,40133,101,government lines only
+1980,NSW,9656,10148,95,government lines only
+1980,VIC,5597,5856,96,government lines only
+1980,QLD,9757,9904,99,government lines only
+1980,SA,5970,5914,101,government lines only
+1980,WA,7489,6504,115,government lines only
+1980,TAS,990,851,116,government lines only
+1980,NT,269,278,97,government lines only
+1980,ACT,7,8,92,government lines only
+1980,Australia,39736,39463,101,government lines only
+2026,NSW,6668,6789,98,all operating heavy rail
+2026,VIC,3836,4150,92,all operating heavy rail
+2026,QLD,7555,7682,98,all operating heavy rail
+2026,SA,2885,2904,99,all operating heavy rail
+2026,WA,6920,7474,93,all operating heavy rail
+2026,TAS,631,614,103,all operating heavy rail
+2026,NT,1687,1690,100,all operating heavy rail
+2026,ACT,7,8,98,all operating heavy rail
+2026,Australia,30190,31311,96,all operating heavy rail

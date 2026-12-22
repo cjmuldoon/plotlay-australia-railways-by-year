@@ -1,0 +1,256 @@
+# Main South
+Main South | Central > Granville | 1855-09-26 | | Main Southern railway line
+Main South | Granville > Liverpool | 1856-09-26 | | Main Southern railway line
+Main South | Liverpool > Campbelltown | 1858-05-17 | | Campbelltown railway station
+Main South | Campbelltown > Menangle | 1862-09-01 | | Main Southern railway line
+Main South | Menangle > Picton | 1863-07-01 | | Main Southern railway line
+Picton loop | Picton > Thirlmere > Buxton | 1867-02 | | Picton–Mittagong loop railway line | main line until 1919
+Picton loop | Buxton > Hill Top > Mittagong | 1867-02 | ~1985 | Picton–Mittagong loop railway line
+Main South | Mittagong > Moss Vale | 1867 | | NSWrail.net
+Main South | Moss Vale > Marulan | 1868-08-06 | | Marulan railway station
+Main South | Marulan > Goulburn | 1869-05-19 | | Goulburn railway station
+Main South | Picton > Bargo > Mittagong | 1919-07 | | Picton–Mittagong loop railway line
+Main South | Goulburn > Gunning | 1875-11-09 | | Gunning railway station
+Main South | Gunning > Yass Junction | 1876-07-03 | | Yass Junction railway station
+Main South | Yass Junction > Harden | 1877-03-12 | | Harden railway station
+Main South | Harden > Cootamundra | 1877-11-01 | | Cootamundra railway station
+Main South | Cootamundra > Bethungra > Junee | 1878-07-06 | | Junee railway station
+Main South | Junee > Bomen | 1878 | | NSWrail.net
+Main South | Bomen > Wagga Wagga | 1879-09-01 | | Wagga Wagga railway station
+Main South | Wagga Wagga > Gerogery | 1880 | | NSWrail.net
+Main South | Gerogery > Albury | 1881-02-03 | | Albury railway station
+Yass Town | Yass Junction > Yass | 1892 | 1988 | NSWrail.net
+Camden | Campbelltown > Narellan > Camden | 1882-03-10 | 1963-01-01 | Camden railway line
+East Hills | Wolli Creek > East Hills | 1931 | | East Hills railway line
+East Hills | East Hills > Holsworthy > Glenfield | 1987 | | East Hills railway line
+South West Rail Link | Glenfield > Leppington | 2015-02-08 | | South West Rail Link
+Holsworthy | Liverpool > Holsworthy | 1918-01-21 | 1977-06-21 | Holsworthy railway line
+Crookwell | Goulburn > Roslyn > Crookwell | 1902-04-22 | 1989-09-18 | Crookwell railway line
+Taralga | Roslyn > Taralga | 1926-02-23 | 1957-05-01 | Taralga railway line
+Bombala line | Goulburn > Tarago | 1884-01-03 | | Bombala railway line
+Bombala line | Tarago > Bungendore | 1885-03-04 | | Bombala railway line
+Bombala line | Bungendore > Queanbeyan | 1887-09-08 | | Bombala railway line
+Bombala line | Queanbeyan > Michelago | 1887-12-07 | 1989-05 | Bombala railway line
+Bombala line | Michelago > Bredbo > Cooma | 1889-05-31 | 1989-05 | Bombala railway line
+Bombala line | Cooma > Nimmitabel | 1912-04-20 | 1986-03-26 | Bombala railway line
+Bombala line | Nimmitabel > Bombala | 1921-11-21 | 1986-03-26 | Bombala railway line
+Captains Flat | Bungendore > Captains Flat | 1940-06-17 | 1968-08-28 | Captains Flat railway line
+Boorowa | Galong > Boorowa | 1914-10-10 | 1987-12 | Boorowa railway line
+Demondrille line | Harden > Demondrille > Young | 1885-03-26 | ~2009 | Blayney–Demondrille railway line
+Demondrille line | Young > Cowra | 1886-11-02 | ~2009 | Blayney–Demondrille railway line
+Demondrille line | Cowra > Blayney | 1887-08 | ~2009 | Blayney–Demondrille railway line
+Grenfell | Koorawatha > Greenethorpe | 1901 | ~2009 | Grenfell railway line
+Grenfell | Greenethorpe > Grenfell | 1901 | 1991 | Grenfell railway line
+Eugowra | Cowra > Canowindra | 1910-07-04 | 2001 | Eugowra railway line
+Eugowra | Canowindra > Trajere | 1922-12-11 | 2001 | Eugowra railway line
+Eugowra | Trajere > Eugowra | 1922-12-11 | 1991 | Eugowra railway line
+Tumut | Cootamundra > Gundagai | 1885-11-10 | 1984 | Tumut and Kunama railway lines
+Tumut | Gundagai > Gilmore > Tumut | 1903 | 1984 | Tumut and Kunama railway lines
+Kunama | Gilmore > Batlow | 1923-03-22 | 1983 | Tumut and Kunama railway lines
+Kunama | Batlow > Kunama@-35.56,148.094 | 1923-12-17 | 1957 | NSWrail.net
+Tumbarumba | Wagga Wagga > Ladysmith | 1917 | 1987 | Tumbarumba railway line
+Tumbarumba | Ladysmith > Humula | 1917 | 1974 | Tumbarumba railway line
+Tumbarumba | Humula > Tumbarumba | 1921 | 1974 | Tumbarumba railway line
+Kywong | Uranquinty > Galore | 1928-10-30 | 1988 | Kywong railway line
+Kywong | Galore > Kywong | 1929-03-23 | 1988 | Kywong railway line
+Westby | The Rock > Mangoplah | 1925-08-05 | 1956-07-10 | Westby railway line
+Westby | Mangoplah > Westby | 1925-08-05 | 1952-01-24 | Westby railway line
+Oaklands branch | The Rock > Lockhart | 1901 | | Oaklands railway line, New South Wales
+Oaklands branch | Lockhart > Boree Creek | 1910 | | NSWrail.net
+Oaklands branch | Boree Creek > Urana | 1911 | 1988 | NSWrail.net
+Oaklands branch | Urana > Oaklands | 1912 | 1982 | NSWrail.net
+Oaklands line | Yarrawonga > Oaklands | 1938-08 | | Oaklands railway line, Victoria | built 1932, handed over 1938
+Rand | Henty > Rand | 1920-10-16 | 1987-06-17 | Rand railway line
+Holbrook | Culcairn > Holbrook | 1902-09-18 | 1987-02-02 | Holbrook railway line
+Corowa | Culcairn > Brocklesby | 1892-10-03 | 1991 | NSWrail.net
+Corowa | Brocklesby > Corowa | 1892-10-03 | 1989-01 | Corowa railway line
+# Riverina
+Hay line | Junee > Narrandera | 1881-02-28 | | NSWrail.net
+Hay line | Narrandera > Yanco | 1881 | | NSWrail.net
+Hay line | Yanco > Willbriggie | 1881 | 2004 | Hay railway line
+Hay line | Willbriggie > Carrathool | 1882 | 1989 | NSWrail.net
+Hay line | Carrathool > Hay | 1882-07-04 | 1989 | NSWrail.net
+Griffith line | Yanco > Griffith | 1922 | | NSWrail.net
+Tocumwal branch | Narrandera > Jerilderie | 1884 | 1988-12 | Tocumwal railway line, New South Wales
+Tocumwal branch | Jerilderie > Berrigan | 1896 | 1986-09 | Tocumwal railway line, New South Wales
+Tocumwal branch | Berrigan > Finley | 1898 | 1986-09 | Tocumwal railway line, New South Wales
+Tocumwal branch | Finley > Tocumwal | 1914 | 1986-09 | Tocumwal railway line, New South Wales
+Deniliquin line | Moama > Barnes > Deniliquin | 1876 | ~2008 | Deniliquin railway line
+Balranald | Barnes > Caldwell | 1926-03-26 | 2008-05-12 | Balranald railway line
+Balranald | Caldwell > Moulamein | 1926-03-26 | 2006-03-09 | Balranald railway line
+Balranald | Moulamein > Balranald | 1926-03-26 | 1986 | Balranald railway line
+Stony Crossing | Murrabit > Stony Crossing | 1928-03-16 | 1961-12-20 | Stony Crossing railway line
+Lake Cargelligo line | Cootamundra > Stockinbingal > Temora | 1893 | | NSWrail.net
+Lake Cargelligo line | Temora > Barmedman > Wyalong | 1903 | | NSWrail.net
+Lake Cargelligo line | Wyalong > Ungarie > Lake Cargelligo | 1917-11-13 | | Lake Cargelligo railway line
+Naradhan | Ungarie > Naradhan | 1929-02-11 | | Naradhan railway line
+Burcher | West Wyalong > Burcher | 1929-12-16 | 2005-06-30 | Burcher railway line
+Rankins Springs | Barmedman > Rankins Springs | 1923-01-08 | 2005-07-04 | NSWrail.net
+Roto line | Temora > Ariah Park | 1906 | | NSWrail.net
+Roto line | Ariah Park > Barellan | 1908 | | NSWrail.net
+Roto line | Barellan > Griffith | 1916 | | NSWrail.net
+Roto line | Griffith > Hillston | 1923 | | NSWrail.net
+Roto line | Hillston > Roto | 1931 | 1986 | NSWrail.net
+Forbes line | Stockinbingal > Caragabal | 1916 | | NSWrail.net
+Forbes line | Caragabal > Forbes | 1918 | | Stockinbingal–Parkes railway line
+Forbes line | Forbes > Parkes | 1893 | | Stockinbingal–Parkes railway line
+# West
+Main West | Granville > Blacktown | 1860 | | Main Western railway line
+Main West | Blacktown > Rooty Hill | 1861 | | NSWrail.net
+Main West | Rooty Hill > Penrith | 1863-01-19 | | Penrith railway station, Sydney
+Main West | Penrith > Glenbrook > Wentworth Falls | 1867 | | Main Western railway line
+Main West | Wentworth Falls > Mount Victoria | 1868-05-01 | | Mount Victoria railway station
+Main West | Mount Victoria > Bowenfels | 1869 | | NSWrail.net
+Main West | Bowenfels > Wallerawang | 1870 | | Main Western railway line
+Main West | Wallerawang > Rydal > Tarana | 1872-04-22 | | Tarana railway station
+Main West | Tarana > Brewongle > Raglan | 1873 | | NSWrail.net
+Main West | Raglan > Bathurst | 1876-04-04 | | Bathurst railway station, New South Wales
+Main West | Bathurst > Blayney | 1876-11-01 | | Blayney railway station
+Main West | Blayney > Orange | 1877-04-19 | | Orange railway station, New South Wales
+Main West | Orange > Wellington | 1880-06-01 | | Wellington railway station, New South Wales
+Main West | Wellington > Dubbo | 1881-02-01 | | Dubbo railway station
+Main West | Dubbo > Trangie > Nevertire | 1883-05-01 | | Nevertire railway station
+Main West | Nevertire > Nyngan | 1883 | | Main Western railway line
+Main West | Nyngan > Byrock | 1884 | 1989-04 | Main Western railway line
+Main West | Byrock > Bourke | 1885-08-03 | 1989-04 | Bourke railway station
+Brewarrina | Byrock > Brewarrina | 1901-09-02 | 1974-01-18 | Brewarrina railway line
+Cobar | Nyngan > Cobar | 1892-07-01 | | Cobar railway line
+Cobar | Cobar > Elura Mine@-31.166,145.65 | 1982 | | NSWrail.net
+Warren | Nevertire > Warren | 1898 | | Warren railway line
+Coonamble | Dubbo > Gilgandra > Coonamble | 1903 | | Coonamble railway line
+Merrygoen line | Dubbo > Merrygoen | 1918-04-08 | | Troy Junction–Merrygoen railway line
+Richmond line | Blacktown > Richmond | 1864-12-01 | | Richmond railway line
+Kurrajong | Richmond > Kurrajong | 1926-11-08 | 1952-07-26 | Richmond–Kurrajong railway line
+Oberon | Tarana > Oberon | 1923-10-03 | 1979 | Oberon railway line
+Newnes | Newnes Junction > Newnes@-33.181,150.234 | 1907 | 1932 | Newnes railway line
+Ropes Creek | St Marys > Ropes Creek | 1942-06-29 | 1986-03-22 | Ropes Creek railway line
+Rogans Hill | Westmead > Castle Hill > Rogans Hill | 1924-11-24 | 1932-01-31 | Rogans Hill railway line
+Gwabegar line | Wallerawang > Capertee | 1882-05-15 | | Gwabegar railway line
+Gwabegar line | Capertee > Kandos > Rylstone | 1884-06-09 | | Gwabegar railway line
+Gwabegar line | Rylstone > Mudgee | 1884-09-10 | 2007-06-30 | Gwabegar railway line
+Gwabegar line | Mudgee > Gulgong | 1909-04-14 | 2007-06-30 | Gwabegar railway line
+Gwabegar line | Gulgong > Dunedoo | 1910-11-28 | | Gwabegar railway line
+Gwabegar line | Dunedoo > Merrygoen > Binnaway | 1917-04-02 | | Gwabegar railway line
+Gwabegar line | Binnaway > Coonabarabran | 1917-06-11 | 2005-10-28 | Gwabegar railway line
+Gwabegar line | Coonabarabran > Gwabegar | 1923-09-10 | 2005-10-28 | Gwabegar railway line
+Coolah | Craboon > Coolah | 1920-03-30 | 1986-01-29 | Coolah railway line
+Binnaway line | Binnaway > Werris Creek | 1923 | | NSWrail.net
+Sandy Hollow line | Sandy Hollow > Ulan | 1982 | | Sandy Hollow–Gulgong railway line
+Sandy Hollow line | Ulan > Gulgong | 1985 | | Sandy Hollow–Gulgong railway line
+Merriwa | Muswellbrook > Denman | 1915-04-26 | | Merriwa railway line
+Merriwa | Denman > Sandy Hollow | 1917-10-29 | | Merriwa railway line
+Merriwa | Sandy Hollow > Merriwa | 1917-10-29 | 1987-05-08 | Merriwa railway line
+Molong to Dubbo | Molong > Yeoval | 1925 | 1993 | Molong–Dubbo railway line
+Molong to Dubbo | Yeoval > Dubbo | 1925 | 1987 | Molong–Dubbo railway line
+Broken Hill line | Orange > Molong | 1885 | | Broken Hill railway line
+Broken Hill line | Molong > Parkes | 1893 | | Broken Hill railway line
+Broken Hill line | Parkes > Bogan Gate > Condobolin | 1898 | | Broken Hill railway line
+Broken Hill line | Condobolin > Roto > Trida | 1919 | | Broken Hill railway line
+Broken Hill line | Trida > Ivanhoe > Menindee | 1927 | | Broken Hill railway line
+Broken Hill line | Menindee > Broken Hill | 1919 | | Broken Hill railway line
+Silverton Tramway | Broken Hill > Silverton > Cockburn | 1888-01-12 | 1970-01-09 | Silverton Tramway
+Standard gauge to SA | Broken Hill > SA border@-32.09,141.0 | 1970-01 | | Crystal Brook–Broken Hill railway line
+Tarrawingee | Broken Hill > Tarrawingee | 1891-06-09 | 1929-12-31 | Tarrawingee Tramway
+Mount Hope | Matakana > Mount Hope | 1919 | 1924-07-06 | Mount Hope railway line
+Tottenham | Bogan Gate > Trundle | 1907 | | Broken Hill railway line
+Tottenham | Trundle > Tullamore | 1908 | | Broken Hill railway line
+Tottenham | Tullamore > Tottenham | 1916 | | Broken Hill railway line
+Narromine line | Parkes > Peak Hill > Narromine | 1914 | | NSWrail.net
+Cadia | Spring Hill > Cadia | 1919-02-17 | 1945-08 | Cadia Mine railway line
+# North
+Main North | Newcastle > East Maitland | 1857-03-30 | | Main Northern railway line
+Main North | East Maitland > Maitland | 1858-07-27 | | Main Northern railway line
+Main North | Maitland > Branxton | 1862-03-24 | | NSWrail.net
+Main North | Branxton > Singleton | 1863-05-07 | | Singleton railway station, New South Wales
+Main North | Singleton > Muswellbrook | 1869-05-19 | | Muswellbrook railway station
+Main North | Muswellbrook > Scone | 1871-04-17 | | Scone railway station
+Main North | Scone > Murrurundi | 1872-04-04 | | Murrurundi railway station
+Main North | Murrurundi > Quirindi | 1877-08-13 | | Quirindi railway station
+Main North | Quirindi > Werris Creek > West Tamworth | 1878 | | Main Northern railway line
+Main North | West Tamworth > Tamworth | 1882-01-09 | | Tamworth railway station, New South Wales
+Main North | Tamworth > Uralla | 1882-08-02 | | Uralla railway station
+Main North | Uralla > Armidale | 1883-02-03 | | Armidale railway station
+Main North | Armidale > Dumaresq | 1884 | 1988 | NSWrail.net
+Main North | Dumaresq > Guyra > Glen Innes | 1884 | 1988 | NSWrail.net
+Main North | Glen Innes > Tenterfield | 1886-09-01 | 1988 | Tenterfield railway station
+Main North | Tenterfield > QLD border@-28.92,151.93 | 1888 | 1988 | Main Northern railway line
+Main North | Strathfield > Hornsby | 1886-09-17 | | Hornsby railway station
+Main North | Hornsby > Hawkesbury River | 1887 | | Main Northern railway line
+Main North | Hawkesbury River > Wondabyne | 1889 | | Main Northern railway line
+Main North | Wondabyne > Gosford | 1888 | | Main Northern railway line
+Main North | Gosford > Fassifern > Broadmeadow | 1887-08-15 | | Gosford railway station
+Morpeth | East Maitland > Morpeth | 1864-05-02 | 1953 | East Maitland–Morpeth railway line
+Toronto | Fassifern > Toronto | 1891-03-07 | 1990-03-10 | Toronto railway line
+Belmont | Adamstown > Belmont | 1916 | 1991-12-19 | Belmont railway line, New South Wales | first part from 1892
+Richmond Vale | Hexham > Richmond Main > Pelaw Main | 1905-06 | 1987 | Richmond Vale railway line
+Cessnock line | Maitland > East Greta > Weston | 1902-12-29 | 2020-03 | South Maitland Railway
+Cessnock line | Weston > Cessnock > Pelton | 1904-02 | 2020-03 | South Maitland Railway
+Mungindi line | Werris Creek > Gunnedah | 1879 | | Mungindi railway line
+Mungindi line | Gunnedah > Boggabri | 1882 | | NSWrail.net
+Mungindi line | Boggabri > Narrabri | 1884 | | Mungindi railway line
+Mungindi line | Narrabri > Moree | 1897 | | Mungindi railway line
+Mungindi line | Moree > Garah > Weemelah | 1914 | | Mungindi railway line
+Mungindi line | Weemelah > Mungindi | 1914 | 1974 | Mungindi railway line
+Boggabilla | Camurra > North Star | 1932-06-20 | | Boggabilla railway line
+Boggabilla | North Star > Boggabilla | 1932-06-20 | 1987-11-23 | Boggabilla railway line
+Inverell | Moree > Biniguy | 1900-02-01 | 1994-06-14 | Inverell railway line
+Inverell | Biniguy > Gravesend | 1900-02-01 | 1991-08 | Inverell railway line
+Inverell | Gravesend > Delungra | 1901-11-25 | 1987 | Inverell railway line
+Inverell | Delungra > Inverell | 1902-03-10 | 1987 | Inverell railway line
+Barraba | Tamworth > Manilla | 1899 | 1987 | NSWrail.net
+Barraba | Manilla > Barraba | 1908-09-21 | ~1985 | Barraba railway line
+Walgett | Narrabri West > Wee Waa > Burren Junction | 1903 | | Mungindi railway line
+Walgett | Burren Junction > Cryon | 1905 | | Mungindi railway line
+Walgett | Cryon > Walgett | 1908 | | Mungindi railway line
+Pokataroo | Burren Junction > Merrywinebone | 1906 | | Mungindi railway line
+Pokataroo | Merrywinebone > Pokataroo | 1906 | 1974 | Mungindi railway line
+# North Coast
+North Coast line | Maitland > Paterson > Dungog | 1911-04-14 | | Dungog railway station
+North Coast line | Dungog > Gloucester > Taree | 1913-02-05 | | Taree railway station
+North Coast line | Taree > Wauchope | 1915-04-12 | | Wauchope railway station
+North Coast line | Wauchope > Kempsey | 1917-12-03 | | Kempsey railway station
+North Coast line | Kempsey > Macksville | 1919-07-01 | | Macksville railway station
+North Coast line | Macksville > Urunga > Raleigh | 1923 | | NSWrail.net
+North Coast line | Raleigh > Coffs Harbour | 1915-08-30 | | Coffs Harbour railway station
+North Coast line | Coffs Harbour > Glenreagh | 1922 | | North Coast railway line, New South Wales
+North Coast line | Glenreagh > South Grafton | 1915-10-12 | | Grafton railway station, New South Wales
+North Coast line | South Grafton > Grafton City | 1932 | | North Coast railway line, New South Wales
+North Coast line | Grafton City > Casino | 1905-11-06 | | Old Grafton railway station
+North Coast line | Casino > Kyogle | 1910-06-25 | | Kyogle railway station
+North Coast line | Kyogle > Border Loop@-28.3655,152.962 | 1930-09-27 | | Sydney–Brisbane rail corridor
+Dorrigo | Glenreagh > Dorrigo | 1924-12-23 | 1972-10-27 | Dorrigo railway line
+Murwillumbah line | Casino > Lismore | 1903-10-19 | 2004-05 | Murwillumbah railway line
+Murwillumbah line | Lismore > Byron Bay > Mullumbimby | 1894-05-15 | 2004-05 | Murwillumbah railway line
+Murwillumbah line | Mullumbimby > Murwillumbah | 1894-12-24 | 2004-05 | Murwillumbah railway line
+Ballina | Booyong > Ballina | 1930 | 1949-01-12 | Murwillumbah railway line
+# South Coast
+South Coast line | Redfern > Hurstville | 1884 | | NSWrail.net
+South Coast line | Hurstville > Sutherland | 1885-12-09 | | South Coast railway line, New South Wales
+South Coast line | Sutherland > Waterfall | 1886 | | South Coast railway line, New South Wales
+South Coast line | Waterfall > Helensburgh > Clifton@-34.262,150.965 | 1888 | | South Coast railway line, New South Wales
+South Coast line | Clifton@-34.262,150.965 > Wollongong > Bombo | 1887 | | South Coast railway line, New South Wales
+South Coast line | Bombo > Kiama > Bomaderry | 1893 | | South Coast railway line, New South Wales
+Moss Vale line | Unanderra > Moss Vale | 1932-08-20 | | Unanderra–Moss Vale railway line
+Port Kembla | Coniston > Port Kembla | 1916 | | NSWrail.net
+Cronulla | Sutherland > Cronulla | 1939-12-16 | | Cronulla railway line
+# Sydney
+Bankstown line | Sydenham > Belmore | 1895-02-01 | | Bankstown railway line
+Bankstown line | Belmore > Bankstown | 1909-04-14 | | Bankstown railway line
+Bankstown line | Bankstown > Sefton | 1928-07-16 | | Bankstown railway line
+Regents Park | Lidcombe > Regents Park | 1912 | | NSWrail.net
+Regents Park | Regents Park > Cabramatta | 1924 | | NSWrail.net
+North Shore line | Hornsby > St Leonards | 1890-01-01 | | North Shore railway line
+North Shore line | St Leonards > Waverton | 1893-05-01 | | North Shore railway line
+Harbour Bridge | Waverton > North Sydney > Wynyard | 1932-03-19 | | North Shore railway line
+City Circle | Central > St James | 1926 | | NSWrail.net
+City Circle | Central > Wynyard | 1932 | | NSWrail.net
+City Circle | St James > Circular Quay > Wynyard | 1956 | | NSWrail.net
+Carlingford line | Clyde > Rosehill | 1888-01-17 | 2020-01-05 | Carlingford railway line
+Carlingford line | Rosehill > Carlingford | 1896-04-20 | 2020-01-05 | Carlingford railway line
+Eastern Suburbs line | Redfern > Bondi Junction | 1979-06-23 | | Eastern Suburbs railway line
+Airport line | Central > Domestic Airport > Wolli Creek | 2000 | | NSWrail.net
+Epping to Chatswood | Epping > Chatswood | 2009-02-23 | | Epping to Chatswood rail link
+Metro North West | Epping > Castle Hill > Tallawong | 2019-05-26 | | Epping to Chatswood rail link
+Metro City | Chatswood > Barangaroo > Sydenham | 2024-08-19 | | Epping to Chatswood rail link
+Goods lines | Marrickville > Rozelle | 1916 | | NSWrail.net
+Botany line | Marrickville > Port Botany | 1925 | | NSWrail.net

@@ -1,0 +1,6 @@
+data/australia-railways.geojson holds geometry from OpenStreetMap and is shared under the Open Database License 1.0
+(https://opendatacommons.org/licenses/odbl/1-0/). Keep the credits in NOTICE with it, and share changed versions of the
+database under the same licence.
+
+The other tables in data/ (dates, lengths and their sources) and the charts in visuals/ are shared under Creative Commons
+Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).

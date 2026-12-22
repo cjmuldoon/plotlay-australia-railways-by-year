@@ -1,0 +1,260 @@
+# Melbourne
+Port Melbourne line | Flinders Street > Port Melbourne | 1854-09-12 | 1987-10 | Rail transport in Victoria | became light rail 1987
+St Kilda line | South Melbourne > St Kilda | 1857-05-13 | 1987-07-31 | St Kilda railway line | became light rail 1987
+Geelong line | Newport > Werribee > Geelong | 1857-06-25 | | Rail transport in Victoria
+Williamstown line | Southern Cross > Footscray > Newport > Williamstown | 1859-01-13 | | Williamstown line
+Bendigo line | Footscray > Sunshine > Sunbury | 1859-01-13 | | Deniliquin railway line
+Bendigo line | Sunbury > Woodend | 1861-07-08 | | Deniliquin railway line
+Bendigo line | Woodend > Kyneton | 1862-04-25 | | Deniliquin railway line
+Bendigo line | Kyneton > Castlemaine | 1862-10-15 | | Deniliquin railway line
+Bendigo line | Castlemaine > Bendigo | 1862-10-20 | | Deniliquin railway line
+Echuca line | Bendigo > Echuca | 1864-09-19 | | Deniliquin railway line
+Deniliquin line | Echuca > Moama | 1876 | | Deniliquin railway line
+Ballarat via Geelong | Geelong > Ballarat | 1862-04-10 | | Geelong–Ballarat railway line
+Essendon line | North Melbourne > Essendon | 1860 | | North East railway line
+Flemington Racecourse | Newmarket > Flemington Racecourse | 1861-02 | | Flemington Racecourse line
+North East line | Essendon > Tallarook | 1872 | | North East railway line
+North East line | Tallarook > Seymour > Longwood | 1872 | | North East railway line
+North East line | Longwood > Benalla > Wangaratta > Wodonga | 1873 | | North East railway line
+North East line | Wodonga > Albury | 1883 | | North East railway line
+Brighton line | Richmond > South Yarra > Windsor > North Brighton | 1859-12-19 | | St Kilda railway line
+Sandringham line | North Brighton > Sandringham | 1887-09 | | Sandringham line
+Hawthorn | Richmond > Burnley > Hawthorn | 1861-04-13 | | Lilydale line
+Lilydale line | Hawthorn > Camberwell > Ringwood > Lilydale | 1882-12-01 | | Lilydale line
+Belgrave | Ringwood > Upper Ferntree Gully | 1889-12-04 | | Belgrave line
+Gembrook | Upper Ferntree Gully > Belgrave > Emerald > Gembrook | 1900-12 | | Belgrave line
+Glen Waverley line | Burnley > Darling | 1890-03-24 | | Glen Waverley line
+Glen Waverley line | Darling > Glen Waverley | 1930 | | Glen Waverley line
+Frankston line | Caulfield > Mordialloc | 1881-12-19 | | Frankston line
+Frankston line | Mordialloc > Frankston | 1882-08 | | Frankston line
+Stony Point line | Frankston > Baxter | 1888-10-01 | | Stony Point line
+Stony Point line | Baxter > Stony Point | 1889 | | Stony Point line
+Mornington | Baxter > Mornington | 1889-09-10 | 1981 | Mornington Tourist Railway
+Red Hill | Bittern > Red Hill | 1921-12-02 | 1953-07-01 | Red Hill railway line
+Upfield line | North Melbourne > Coburg | 1884-09-09 | | Upfield line
+Upfield line | Coburg > Fawkner > Upfield | 1889-10 | | Upfield line | closed 1903, reopened 1906 and later
+Upfield line | Upfield > Somerton | 1889-10 | 1956-05 | Upfield line
+Whittlesea line | Clifton Hill > Reservoir > Epping | 1889-12-23 | | Whittlesea railway line
+Whittlesea line | Epping > South Morang | 1889-12-23 | | Whittlesea railway line
+Whittlesea line | South Morang > Whittlesea | 1889-12-23 | 1959-11-29 | Whittlesea railway line
+Hurstbridge line | Clifton Hill > Heidelberg | 1888-05-08 | | Hurstbridge line
+Hurstbridge line | Heidelberg > Eltham | 1902-06 | | Hurstbridge line
+Hurstbridge line | Eltham > Hurstbridge | 1912-06-25 | | Hurstbridge line
+Inner Circle | Royal Park > Clifton Hill | 1888-05-08 | 1981 | Inner Circle railway line
+Outer Circle | Fairfield > East Kew > Riversdale | 1891-03-24 | 1897 | Outer Circle railway line | parts reopened later
+Alamein line | Camberwell > Riversdale > Ashburton | 1890-05-30 | | Alamein line | closed 1897, reopened 1898
+Outer Circle | Ashburton > Oakleigh | 1890-03-24 | 1897 | Outer Circle railway line
+Regional Rail Link | Deer Park West > Wyndham Vale > West Werribee | 2015-06-21 | | Regional Rail Link
+Healesville line | Lilydale > Yarra Glen | 1888-05-15 | 1980-12-09 | Yarra Valley Railway
+Healesville line | Yarra Glen > Healesville | 1889-03-01 | 1980-12-09 | Yarra Valley Railway
+Warburton line | Lilydale > Warburton | 1901-11-13 | 1965-07-29 | Warburton railway line
+# Gippsland
+Gippsland line | South Yarra > Oakleigh | 1879-04-02 | | Rosstown Railway
+Gippsland line | Oakleigh > Dandenong > Pakenham > Bunyip | 1877-10 | | Pakenham line
+Gippsland line | Bunyip > Moe > Morwell | 1878-03-01 | | Moe railway station
+Gippsland line | Morwell > Traralgon > Sale | 1877-06-01 | | Gippsland railway line
+Gippsland line | Sale > Stratford > Bairnsdale | 1888-05-08 | | Gippsland railway line
+Orbost line | Bairnsdale > Orbost | 1916-04-10 | 1987-08-24 | Gippsland railway line
+South Gippsland | Dandenong > Cranbourne | 1888 | | South Gippsland railway line
+South Gippsland | Cranbourne > Koo Wee Rup > Nyora | 1890 | 1998-01-15 | South Gippsland railway line
+South Gippsland | Nyora > Loch | 1890 | 1994-12 | South Gippsland railway line
+South Gippsland | Loch > Korumburra > Leongatha | 1891 | 1994-12 | South Gippsland railway line
+South Gippsland | Leongatha > Foster > Welshpool | 1892 | 1992-06-30 | South Gippsland railway line
+South Gippsland | Welshpool > Alberton | 1892 | 1987-10-26 | South Gippsland railway line
+South Gippsland | Alberton > Port Albert | 1892 | ~1949 | South Gippsland railway line
+Woodside line | Alberton > Yarram | 1921-02-08 | 1987-10-26 | Woodside railway line
+Woodside line | Yarram > Won Wron | 1921-12-16 | 1953-05-25 | Woodside railway line
+Woodside line | Won Wron > Woodside | 1923-06-22 | 1953-05-25 | Woodside railway line
+Barry Beach | Welshpool > Barry Beach | 1969-04-02 | 1992-06-30 | Barry Beach railway line
+Welshpool Jetty | Welshpool > Port Welshpool | 1905-06-26 | 1941-01-01 | Welshpool Jetty railway line
+Wonthaggi | Nyora > Wonthaggi | 1910 | 1978 | Wonthaggi railway line
+Outtrim | Korumburra > Jumbunna | 1894-05-07 | 1953-10-01 | Outtrim railway line
+Outtrim | Jumbunna > Outtrim | 1896-02-05 | 1951-09-04 | Outtrim railway line
+Strzelecki | Koo Wee Rup > Bayles | 1922-06-29 | 1959-02-04 | Strzelecki railway line
+Strzelecki | Bayles > Yannathan | 1922-06-29 | 1950-04-15 | Strzelecki railway line
+Strzelecki | Yannathan > Triholm | 1922-06-29 | 1941-08-07 | Strzelecki railway line
+Strzelecki | Triholm > Strzelecki | 1922-06-29 | 1930-11-22 | Strzelecki railway line
+Noojee | Warragul > Rokeby | 1890-05-12 | 1958 | Noojee railway line
+Noojee | Rokeby > Neerim South | 1892-03-18 | 1958 | Noojee railway line
+Noojee | Neerim South > Nayook | 1917-03-27 | 1954-03-27 | Noojee railway line
+Noojee | Nayook > Noojee | 1919-04-26 | 1954-03-27 | Noojee railway line
+Thorpdale | Moe > Thorpdale | 1888-05-08 | 1958-12-04 | Thorpdale railway line
+Walhalla | Moe > Erica | 1910 | 1954-06-25 | Walhalla railway line
+Walhalla | Erica > Walhalla | 1910 | 1944 | Walhalla railway line
+Mirboo North | Morwell > Boolarra | 1885-04-10 | 1974-06-24 | Mirboo North railway line
+Mirboo North | Boolarra > Mirboo North | 1886 | 1974-06-24 | Mirboo North railway line
+Maffra | Traralgon > Cowwarr | 1883 | 1986 | Maffra railway line
+Maffra | Cowwarr > Maffra | 1887 | 1994 | Maffra railway line
+Maffra | Maffra > Stratford | 1887-11-08 | 1995-03-09 | victorianrailways.net
+Briagolong | Maffra > Briagolong | 1889-08-07 | 1952-07-16 | Briagolong railway line
+# North east
+Wahgunyah | Springhurst > Wahgunyah | 1879-01-29 | 1995-07-01 | Wahgunyah railway line
+Bright line | Wangaratta > Everton > Beechworth | 1876-09-30 | 1976-12-30 | Yackandandah railway line
+Yackandandah | Beechworth > Yackandandah | 1891-07-23 | 1954-07-02 | Yackandandah railway line
+Bright line | Everton > Myrtleford | 1883-12-17 | 1987-04-13 | Bright railway line
+Bright line | Myrtleford > Bright | 1890-10-17 | 1983-11-30 | Bright railway line
+Whitfield | Wangaratta > Whitfield | 1899-03-14 | 1953 | Whitfield railway line
+Peechelba East | Bowser > Peechelba East | 1927-10-31 | 1986-12-08 | Peechelba East railway line
+Cudgewa line | Wodonga > Huon | 1889-09-10 | 1981-03-01 | Cudgewa railway line
+Cudgewa line | Huon > Bolga | 1890-07-18 | 1981-03-01 | Cudgewa railway line
+Cudgewa line | Bolga > Tallangatta | 1891-07-24 | 1981-03-01 | Cudgewa railway line
+Cudgewa line | Tallangatta > Shelley | 1916-06-13 | 1981-03-01 | Cudgewa railway line
+Cudgewa line | Shelley > Beetoomba | 1919-04-10 | 1981-03-01 | Cudgewa railway line
+Cudgewa line | Beetoomba > Cudgewa | 1921-05-05 | 1981-03-01 | Cudgewa railway line
+Tatong | Benalla > Tatong | 1914-06-30 | 1988-04-27 | Tatong railway line
+Oaklands line | Benalla > St James | 1883 | | Oaklands railway line, Victoria
+Oaklands line | St James > Yarrawonga | 1886 | | Oaklands railway line, Victoria
+Mansfield line | Tallarook > Yea | 1883-11-16 | 1978-11-08 | Mansfield railway line
+Mansfield line | Yea > Cathkin | 1889 | 1978-11-08 | Mansfield railway line
+Mansfield line | Cathkin > Mansfield | 1891-10 | 1978-11-08 | Mansfield railway line
+Alexandra | Cathkin > Koriella | 1890-09-16 | 1978-11-08 | Alexandra railway line
+Alexandra | Koriella > Alexandra | 1909-10-28 | 1978-11-08 | Alexandra railway line
+Tocumwal line | Mangalore > Toolamba > Shepparton | 1880 | | Tocumwal railway line, Victoria
+Tocumwal line | Shepparton > Numurkah | 1881 | | Tocumwal railway line, Victoria
+Tocumwal line | Numurkah > Strathmerton | 1888-10-01 | | victorianrailways.net
+Tocumwal line | Strathmerton > Tocumwal | 1908 | | Tocumwal railway line, Victoria
+Cobram | Strathmerton > Cobram | 1888-10-01 | 1999 | Cobram railway line
+Nathalia | Numurkah > Nathalia | 1888-10-01 | 1986-12-08 | victorianrailways.net
+Picola | Nathalia > Picola | 1896-12-15 | 1986-12-08 | victorianrailways.net
+Katamatite | Shepparton > Dookie | 1888-10-01 | 1987.. | victorianrailways.net
+Katamatite | Dookie > Katamatite | 1890-08-11 | 1986-12-08 | Katamatite railway line
+Toolamba to Echuca | Toolamba > Tatura | 1880 | 2020-01-10 | Toolamba–Echuca railway line
+Toolamba to Echuca | Tatura > Echuca | 1887-08-19 | 2020-01-10 | victorianrailways.net
+Colbinabbin | Murchison East > Rushworth | 1890-09-01 | 1987-10-12 | Colbinabbin railway line
+Colbinabbin | Rushworth > Colbinabbin | 1914-08 | 1987-10-12 | Colbinabbin railway line
+Girgarre | Rushworth > Stanhope | 1917-05-15 | 1987-10-12 | Girgarre railway line
+Girgarre | Stanhope > Girgarre | 1917-05-15 | 1975-03 | Girgarre railway line
+Heathcote line | Bendigo > Heathcote | 1888-10 | 1968 | Heathcote railway line
+Heathcote line | Heathcote > Kilmore > Heathcote Junction | 1890-08 | 1968 | Heathcote railway line
+Lancefield | Clarkefield > Lancefield | 1881-06-06 | 1956-08-13 | Lancefield railway line
+Lancefield | Lancefield > Kilmore | 1892-04-06 | 1897-06-01 | Lancefield railway line
+Redesdale | Redesdale Junction > Redesdale | 1891-01-15 | 1954-09-26 | Redesdale railway line
+Daylesford via Carlsruhe | Carlsruhe > Daylesford | 1880-03-17 | 1978-07-03 | Daylesford railway station
+Cohuna | Elmore > Diggora | 1915-11-10 | 1986-12-08 | Cohuna railway line
+Cohuna | Diggora > Cohuna | 1915-11-10 | 1981-03-01 | Cohuna railway line
+# Central and Mallee
+Maryborough line | Castlemaine > Maryborough | 1874-07-07 | 2004 | Moolort railway line
+Maldon | Castlemaine > Maldon | 1884-06-16 | 1976-12-03 | Victorian Goldfields Railway
+Shelbourne | Maldon > Shelbourne | 1891-03-24 | 1969-01-08 | Shelbourne railway line
+Mildura line | Ballarat > Creswick | 1874-07-07 | | victorianrailways.net
+Mildura line | Creswick > Clunes | 1874-11-16 | | victorianrailways.net
+Mildura line | Clunes > Maryborough | 1875-02-02 | | victorianrailways.net
+Mildura line | Maryborough > Dunolly | 1874-10-06 | | victorianrailways.net
+Mildura line | Dunolly > St Arnaud | 1878 | | Mildura railway line
+Mildura line | St Arnaud > Donald | 1882 | | Mildura railway line
+Mildura line | Donald > Birchip | 1893 | | Mildura railway line
+Mildura line | Birchip > Woomelang | 1899 | | Mildura railway line
+Mildura line | Woomelang > Ouyen > Mildura | 1903 | | Mildura railway line
+Mildura line | Mildura > Merbein | 1910 | | Mildura railway line
+Mildura line | Merbein > Yelta | 1925 | | Mildura railway line
+Avoca line | Maryborough > Avoca | 1876 | | Mildura railway line
+Avoca line | Avoca > Ararat | 1890-11 | | Avoca railway line | closed 1959 to 1966 and 2005 to 2018
+Navarre | Ben Nevis > Navarre | 1914-05-26 | 1954-02-25 | Navarre railway line
+Waubra | Ballarat > Waubra | 1888-10-01 | 1968-01-31 | victorianrailways.net
+Dunolly to Inglewood | Dunolly > Inglewood | 1888 | | Robinvale railway line
+Inglewood line | Eaglehawk > Inglewood | 1876 | 2007-05-25 | Eaglehawk–Inglewood railway line
+Kulwin line | Inglewood > Korong Vale | 1882 | | Robinvale railway line
+Kulwin line | Korong Vale > Wycheproof | 1883 | | Kulwin railway line
+Kulwin line | Wycheproof > Sea Lake | 1895-03-08 | | victorianrailways.net
+Kulwin line | Sea Lake > Nandaly | 1914 | 2006 | Kulwin railway line
+Kulwin line | Nandaly > Mittyack | 1919 | 2006 | Kulwin railway line
+Kulwin line | Mittyack > Kulwin | 1920 | 2006 | Kulwin railway line
+Robinvale line | Korong Vale > Boort | 1883 | | Robinvale railway line
+Robinvale line | Boort > Quambatook | 1894 | | Robinvale railway line
+Robinvale line | Quambatook > Ultima | 1900 | | Robinvale railway line
+Robinvale line | Ultima > Chillingollah | 1909 | | Robinvale railway line
+Robinvale line | Chillingollah > Manangatang | 1914 | | Robinvale railway line
+Robinvale line | Manangatang > Annuello | 1921 | 2008-01-18 | Robinvale railway line
+Robinvale line | Annuello > Robinvale | 1924-06-05 | 2008-01-18 | Robinvale railway line
+Swan Hill line | Bendigo > Raywood | 1882 | | Piangil railway line
+Swan Hill line | Raywood > Mitiamo | 1883 | | Piangil railway line
+Swan Hill line | Mitiamo > Pyramid > Kerang | 1884 | | Piangil railway line
+Swan Hill line | Kerang > Swan Hill | 1890 | | Piangil railway line
+Swan Hill line | Swan Hill > Piangil | 1915 | | Piangil railway line
+Yungera | Piangil > Kooloonong | 1920 | 1981 | Piangil railway line
+Yungera | Kooloonong > Yungera | 1926 | 1957 | Piangil railway line
+Koondrook | Kerang > Koondrook | 1889-07-19 | 1981-03-03 | Kerang–Koondrook Tramway
+Stony Crossing | Kerang > Murrabit | 1924-12 | 1961-12-20 | Stony Crossing railway line
+Stony Crossing | Murrabit > NSW border@-35.523,143.955 | 1928-03-16 | 1961-12-20 | Stony Crossing railway line
+Morkalla | Red Cliffs > Werrimull | 1924-04-10 | 1988 | Morkalla railway line
+Morkalla | Werrimull > Meringur | 1925-10 | 1988 | Morkalla railway line
+Morkalla | Meringur > Morkalla | 1931-06 | 1988 | Morkalla railway line
+Millewa South | Nowingi > Millewa South@-34.888,142.300 | 1942 | 1988 | Millewa South railway line
+Pinnaroo line | Ouyen > Murrayville | 1912-06-25 | 2007-10-04 | Pinnaroo railway line, Victoria
+Pinnaroo line | Murrayville > Panitya | 1915 | 2007-10-04 | Pinnaroo railway line, Victoria
+# West
+Ballarat direct | Sunshine > Melton | 1884-04-02 | | victorianrailways.net
+Ballarat direct | Melton > Parwan | 1886-04-01 | | victorianrailways.net
+Ballarat direct | Parwan > Bacchus Marsh | 1887-02-16 | | victorianrailways.net
+Ballarat direct | Bacchus Marsh > Ballan | 1889-12-04 | | victorianrailways.net
+Ballarat direct | Ballan > Gordon | 1886-12-22 | | victorianrailways.net
+Ballarat direct | Gordon > Warrenheip | 1879-05-07 | | victorianrailways.net
+Serviceton line | Ballarat > Beaufort | 1874-08-11 | | Beaufort railway station, Victoria
+Serviceton line | Beaufort > Ararat | 1875-04-07 | | Ararat railway line
+Serviceton line | Ararat > Stawell | 1876-04-14 | | Stawell railway station
+Serviceton line | Stawell > Horsham | 1879-02-05 | | Horsham railway station, Victoria
+Serviceton line | Horsham > Dimboola | 1882-07-01 | | Dimboola railway station
+Serviceton line | Dimboola > Nhill > Serviceton | 1887-01-19 | | Nhill railway station
+Daylesford via Creswick | North Creswick > Newlyn > Rocklyn | 1887-01 | 1976 | Ballarat to Daylesford railway line
+Daylesford via Creswick | Rocklyn > Daylesford | 1887-06 | 1953 | Ballarat to Daylesford railway line
+Buninyong | Ballarat East > Buninyong | 1889-09-11 | 1947-02-02 | Buninyong railway line
+Skipton | Ballarat > Newtown > Linton | 1890-10-10 | 1986-12-04 | Skipton railway line
+Skipton | Linton > Skipton | 1916 | 1986-12-04 | Skipton railway line
+Maroona line | Gheringhap > Cressy > Maroona | 1913 | | Geelong–Ballarat railway line
+Colac to Ballarat | Beeac > Cressy | 1910-12-01 | 1953-11-18 | victorianrailways.net
+Colac to Ballarat | Cressy > Newtown | 1911-09-25 | 1953-11-18 | victorianrailways.net
+Beeac | Irrewarra > Beeac | 1889-08-07 | 1953-11-18 | victorianrailways.net
+Alvie | Colac > Alvie | 1923-06-21 | 1954-12-17 | Alvie railway line
+Crowes | Colac > Beech Forest > Weeaproinah | 1902-03-01 | 1962-06-30 | Crowes railway line
+Crowes | Weeaproinah > Crowes | 1911-06-20 | 1954-12-11 | Crowes railway line
+Forrest | Birregurra > Deans Marsh | 1889-12-19 | 1957-03-04 | Forrest railway line
+Forrest | Deans Marsh > Forrest | 1891-06-05 | 1957-03-04 | Forrest railway line
+Wensleydale | Moriac > Wensleydale | 1890-03 | 1948 | Wensleydale railway line, Victoria
+Queenscliff | South Geelong > Queenscliff | 1879-05-21 | 1976-11-06 | Bellarine Railway
+Warrnambool line | Geelong > Winchelsea | 1876-11-25 | | Warrnambool railway line
+Warrnambool line | Winchelsea > Birregurra > Colac | 1877-07-27 | | Warrnambool railway line
+Warrnambool line | Colac > Camperdown | 1883-07-02 | | Warrnambool railway line
+Warrnambool line | Camperdown > Terang | 1887-04-23 | | Warrnambool railway line
+Warrnambool line | Terang > Warrnambool | 1890-02-04 | | Warrnambool railway line
+Port Fairy line | Warrnambool > Koroit > Port Fairy | 1890-02-04 | 1977-09-12 | Hamilton–Koroit railway line
+Mortlake | Terang > Mortlake | 1890-02-04 | 1978-08-01 | Mortlake railway line
+Timboon | Camperdown > Timboon | 1892-04-05 | 1986-12-08 | Timboon railway line
+Hamilton to Koroit | Hamilton > Penshurst > Koroit | 1890-08-22 | 1977-09-12 | Hamilton–Koroit railway line
+Penshurst | Dunkeld > Penshurst | 1890-08-22 | 1891-03-24 | victorianrailways.net
+Portland line | Ararat > Maroona > Dunkeld | 1877-04-24 | | victorianrailways.net
+Portland line | Dunkeld > Hamilton | 1877-10-29 | | victorianrailways.net
+Portland line | Hamilton > Heywood > Portland | 1877-12-19 | | victorianrailways.net
+Casterton | Branxholme > Henty | 1884-02-15 | 1977-09-12 | Casterton railway line
+Casterton | Henty > Casterton | 1884 | 1977-09-12 | Casterton railway line
+Coleraine | Hamilton > Coleraine | 1888-11-20 | 1977-09-12 | Coleraine railway line
+Mount Gambier line | Heywood > Dartmoor | 1916-06-22 | 1995-04-11 | Mount Gambier–Heywood railway line
+Mount Gambier line | Dartmoor > SA border@-37.819,140.965 | 1917-11-28 | 1995-04-11 | Mount Gambier–Heywood railway line
+Balmoral line | East Natimuk > Noradjuha | 1887-08-25 | 1986 | Balmoral railway line
+Balmoral line | Noradjuha > Toolondo | 1912-09-24 | 1979-07 | Balmoral railway line
+Balmoral line | Toolondo > Kanagulk | 1917-12-17 | 1979-07 | Balmoral railway line
+Balmoral line | Kanagulk > Balmoral | 1919-06-16 | 1979-07 | Balmoral railway line
+Balmoral line | Hamilton > Cavendish | 1915-11-01 | 1979-07 | Balmoral railway line
+Balmoral line | Cavendish > Balmoral | 1920-11-19 | 1979-07 | Balmoral railway line
+Carpolac | Horsham > East Natimuk | 1887-08 | 1988 | Carpolac railway line
+Carpolac | East Natimuk > Goroke | 1894-07 | 1986-12-08 | Carpolac railway line
+Carpolac | Goroke > Carpolac | 1927 | 1986-12-08 | Carpolac railway line
+Hopetoun line | Murtoa > Warracknabeal | 1886-05-12 | | Hopetoun railway line
+Hopetoun line | Warracknabeal > Beulah | 1893-01-05 | | Hopetoun railway line
+Hopetoun line | Beulah > Hopetoun | 1894-03-06 | | Hopetoun railway line
+Patchewollock | Hopetoun > Patchewollock | 1925-05-06 | 1986-12-08 | victorianrailways.net
+Bolangum | Lubeck > Rupanyup | 1887-06-01 | 1983-10-28 | Bolangum railway line
+Bolangum | Rupanyup > Marnoo | 1909-06 | 1983-10-28 | Bolangum railway line
+Bolangum | Marnoo > Bolangum | 1927-07 | 1983-10-28 | Bolangum railway line
+Yaapeet line | Dimboola > Jeparit | 1894-06-19 | | Yaapeet railway line
+Yaapeet line | Jeparit > Rainbow | 1899-11-02 | | Yaapeet railway line
+Yaapeet line | Rainbow > Yaapeet | 1914-06-26 | | Yaapeet railway line
+Yanac | Jeparit > Lorquon | 1912-12-10 | 1986-12-08 | Yanac railway line
+Yanac | Lorquon > Yanac | 1916-06 | 1986-12-08 | Yanac railway line
+
+Wedderburn | Korong Vale > Wedderburn | 1887-04-21 | 1986-12-08 | victorianrailways.net
+Kew | Hawthorn > Kew | 1887-12-19 | 1957-05-13 | victorianrailways.net
+Grampians | Stawell > Grampians Quarry@-37.09,142.52 | 1882-02-23 | 1949-03-29 | victorianrailways.net
+Fyansford | North Geelong > Fyansford | 1918-09-09 | 1968.. | victorianrailways.net
+Newport to Sunshine | Newport > Brooklyn > Sunshine | 1887-09-24 | | victorianrailways.net
+Albion to Jacana | Albion > Jacana | 1929-07-01 | | victorianrailways.net
+Yallourn | Moe > Yallourn@-38.18,146.34 | 1953-09-06 | 1986-12-08 | victorianrailways.net

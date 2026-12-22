@@ -1,0 +1,7 @@
+North Australia Railway | Darwin > Adelaide River > Pine Creek | 1889-09-30 | 1976-06 | North Australia Railway | only=NORTH AUSTRALIA/UNKNOWN
+North Australia Railway | Pine Creek > Emungalan | 1917 | 1976-06 | North Australia Railway | only=NORTH AUSTRALIA/UNKNOWN
+North Australia Railway | Emungalan > Katherine | 1926-01-21 | 1976-06 | Katherine, Northern Territory | only=NORTH AUSTRALIA/UNKNOWN
+North Australia Railway | Katherine > Mataranka > Birdum | 1929 | 1976-06 | North Australia Railway | only=NORTH AUSTRALIA/UNKNOWN
+Tarcoola to Darwin | Alice Springs > Tennant Creek > Katherine > Darwin | 2004-01-17 | | Adelaide–Darwin railway line
+Central Australia Railway | SA border@-26.0,134.774 > Finke > Alice Springs | 1929-08-06 | 1980 | Central Australia Railway
+Tarcoola to Darwin | SA border@-26.0,133.408 > Alice Springs | 1980-10 | | Adelaide–Darwin railway line
